@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="banner.svg" width="100%"/>
+<img src="banner.svg" width="420"/>
 
 ### Hi, I'm Mr Psycho
 
@@ -41,10 +41,10 @@ Discord `eozffprivacy`
 
 #### GitHub Stats
 
-<img src="https://github-readme-stats.vercel.app/api?username=estrupadordepaneleirodopei-collab&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" height="150"/>
+<img src="https://github-readme-stats.vercel.app/api?username=estrupadordepaneleirodopei-collab&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" height="140"/>
 
 #### Activity Graph
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=estrupadordepaneleirodopei-collab&theme=tokyo-night&hide_border=true&bg_color=0d1117" width="100%"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=estrupadordepaneleirodopei-collab&theme=tokyo-night&hide_border=true&bg_color=0d1117" width="620"/>
 
 </div>
