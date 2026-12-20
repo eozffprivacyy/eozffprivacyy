@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/estrupadordepaneleirodopei-collab/profile/main/banner.jpg" width="100%"/>
+<img src="banner.svg" width="100%"/>
 
 ### Hi, I'm Mr Psycho
 
