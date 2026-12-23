@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="banner.svg" width="420"/>
+<img src="banner.svg" width="760"/>
 
 ### Hi, I'm Mr Psycho
 
